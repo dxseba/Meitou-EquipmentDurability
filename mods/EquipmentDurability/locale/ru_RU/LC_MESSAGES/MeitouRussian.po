@@ -1,0 +1,64 @@
+msgid ""
+msgstr ""
+"Language: ru_RU\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Repair Weapon"
+msgstr "Починить оружие"
+
+msgid "Repair Armour"
+msgstr "Починить броню"
+
+msgid "Reparar Arma"
+msgstr "Починить оружие"
+
+msgid "Reparar Armadura"
+msgstr "Починить броню"
+
+msgid "Waffe reparieren"
+msgstr "Ваффе Репариэрен"
+
+msgid "Réparer l'arme"
+msgstr "Репарер Л'арме"
+
+msgid "Réparer l'armure"
+msgstr "Репарер Л'Армюр"
+
+msgid "Reparar arma"
+msgstr "Репарационная арма"
+
+msgid "Reparar armadura"
+msgstr "Репарационная бронетехника"
+
+msgid "Sell value"
+msgstr "Продать стоимость"
+
+msgid "repair: nothing to repair, or no repair item"
+msgstr "Ремонт: нечего ремонтировать или нет ремонта"
+
+msgid "repair cancelled: "
+msgstr "Ремонт отменен: "
+
+msgid " (nothing used up)"
+msgstr " (ничего не исчерпано)"
+
+msgid "repair: the game interrupted the repair clip; it plays again once the game lets it"
+msgstr "Ремонт: игра прервала ремонт клипа; он играет снова, как только игра позволяет ему"
+
+msgid "player-crafted, full"
+msgstr "Игровой, полный"
+
+msgid "left out by the ignore list: "
+msgstr "Оставлено в списке игнорирующих: "
+
+msgid "shot by a player character (bolt loaded)"
+msgstr "стреляет персонаж игрока (болт загружен)"
+
+msgid "armour repair: "
+msgstr "ремонт брони: "
+
+msgid " slot chosen"
+msgstr " выбранный слот"
+
+msgid " slot holds nothing to repair"
+msgstr " Слот не имеет ничего для ремонта"

@@ -31,6 +31,7 @@ public sealed class EquipmentDurabilityMod : IMod
 
     public void Initialize(ModContext context)
     {
+        context.AddTranslations("MeitouRussian");
         Config = DurabilityConfig.Load(context.Folder, context.Log);
         var verbose = new VerboseLog(Config, context.Log);
         verbose.Settings();
