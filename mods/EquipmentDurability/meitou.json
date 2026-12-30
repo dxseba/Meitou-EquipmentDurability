@@ -1,0 +1,8 @@
+{
+  "id": "dxseba.equipmentdurability",
+  "version": "1.0.2",
+  "apiVersion": 2,
+  "assemblies": ["EquipmentDurability.dll"],
+  "entry": "Meitou.EquipmentDurability.EquipmentDurabilityMod",
+  "gameVersion": ">=0.37.0"
+}
